@@ -1,4 +1,4 @@
-# Requirement  Anakysis: Desentralisasi Destinasi MICE ke Kota Sekunder
+# Requirement  Analysis: Desentralisasi Destinasi MICE ke Kota Sekunder
 
 **Kelompok 2**MICE 3C
 **Tahap Pengembangan:** Tahap 1 - Requirement Analysis
