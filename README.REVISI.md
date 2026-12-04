@@ -1,11 +1,11 @@
 # Requirement Analysis
-## MICE Nusantara — Incentive Travel Destination Guide
+## MICE Nusantara Incentive Travel Destination Guide
 
 **Kelompok:** 2  
 **Kelas:** MICE 3C  
 **Program studi:** D4 MICE, Politeknik Negeri Jakarta  
 **Mata kuliah:** Web Statis  
-**Tahap:** 1 — Requirement Analysis  
+**Tahap:** 1 Requirement Analysis  
 **Tema:** Mendukung pemerataan manfaat ekonomi pariwisata melalui pengenalan destinasi incentive travel di 10 DPP  
 **Tanggal:** 20 November 2026  
 **Versi:** 2.0
